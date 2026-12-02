@@ -1,0 +1,129 @@
+/* Controls area */
+#controlsWrapper {
+	/* Note: duplicate these across here and #primesList */
+	min-width: 600px;
+	max-width: 1200px;
+	width: 100%;
+	border: 1px solid black;
+	border-radius: 5px;
+	margin: 5px;
+	padding: 5px;
+}
+
+#controlsWrapper > div {
+	/*set width to fit contents*/
+	/*display: inline-block;*/
+	/*border: 1px solid black;*/
+}
+
+#filterOptions {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-evenly;
+}
+
+#addNewWrapper {
+	border: 1px solid black;
+	border-radius: 5px;
+	margin: 5px;
+	padding: 5px;
+}
+
+#feedbackArea {
+	display: none;
+	border: 1px solid black;
+	border-radius: 5px;
+	margin: 5px;
+	padding: 5px;
+	font-size: 16pt;
+	text-align: center;
+}
+
+/* List of primes */
+#primesList .oddRow {
+	/* background-color: #B2FBA5; /* Same green as the complete indicator. */
+	/* background-color: #D4FDC7; /* Lighter, more pastel green. */
+	background-color: #EEE; /* Light grey. */
+}
+
+#primesList {
+	min-width: 600px;
+	max-width: 1200px;
+	width: 100%;
+}
+
+.componentLine {
+	/* break-inside: avoid; */
+	/* to do: doesn't seem to be working. why? */
+	min-width: 250px;
+	/* to do: come up with a more elegant solution to this. */
+}
+
+.components {
+	vertical-align: top;
+}
+
+.componentNameWrapper {
+	display: inline-block;
+	min-width: 100px;
+}
+
+.componentCheckboxWrapper {
+	display: inline-block;
+	min-width: 50px;
+}
+
+.componentButtonsWrapper {
+	display: inline-block;
+	min-width: 75px;
+}
+
+.componentComplete, .BPOwned {
+	background-color: #B2FBA5;
+	/* to do: pick a different shade of green? */
+	/*	 maybe make the row backgrounds a lighter shade and leave this as-is? */
+}
+
+.componentIncomplete, .BPUnowned {
+	background-color: #F09393;
+}
+
+.componentUndefined {
+	background-color: #CCC;
+}
+
+.sortAsc, .sortDesc {
+	color: white;
+	background-color: #555;
+}
+
+.sortAsc > span::after {
+	content: " \2191"; /* Up arrow */
+}
+
+.sortDesc > span::after {
+	content: " \2193"; /* Down arrow */
+}
+
+/* Editing Primes */
+#editingPopup {
+	z-index: 1001;
+	min-width: 500px;
+	min-height: 300px;
+	position: fixed;
+	background-color: white;
+	padding: 10px;
+	border: 1px solid black;
+	border-radius: 5px;
+}
+
+#editingOverlay {
+	z-index: 1000;
+	background-color: black;
+	opacity: 50%;
+	position: fixed;
+	top: 0;
+	left: 0;
+	height: 100%;
+	width: 100%;
+}
